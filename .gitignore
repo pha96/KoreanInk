@@ -1,0 +1,10 @@
+.DS_Store
+.build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+
+# Personal OpenAI credentials
+.env
+Config/Secrets.xcconfig
+Config/Secrets.xcconfig.tmp.*

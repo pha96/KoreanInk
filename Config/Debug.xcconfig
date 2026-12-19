@@ -1,0 +1,7 @@
+#include "Base.xcconfig"
+
+// Personal development credentials are never included in Release builds.
+#include? "Secrets.xcconfig"
+
+SWIFT_ACTIVE_COMPILATION_CONDITIONS = $(inherited) DEBUG
+SWIFT_OPTIMIZATION_LEVEL = -Onone

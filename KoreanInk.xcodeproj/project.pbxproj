@@ -1,0 +1,770 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		01EC2414F735A9A4ECB78C18 /* DictionaryStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2905F6A285D04A753FC34C5C /* DictionaryStoreTests.swift */; };
+		0B2F2AB600F06EA7C2FDC4A2 /* Palette.swift in Sources */ = {isa = PBXBuildFile; fileRef = B074774D2C367E7C9D239C67 /* Palette.swift */; };
+		11BF109C186CB5C9ACCD53F2 /* KoreanInkApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90AF3FDEF19FB7A60F35A4FE /* KoreanInkApp.swift */; };
+		13EEE2748102F8AC96D5352A /* KeychainStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAD845DEF5997C121733A2C1 /* KeychainStore.swift */; };
+		1877280685B8CF42CCB34766 /* PencilCanvasController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7023896C4C9F713B01298D89 /* PencilCanvasController.swift */; };
+		1F6E547A26F65F45A8715D48 /* WorkspaceViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA15756AE18DEE12C66441F1 /* WorkspaceViewModel.swift */; };
+		20D3553E78C247689662FCA5 /* OCRWorker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 704F0BC3EE0F14B64737A154 /* OCRWorker.swift */; };
+		2487F01E5E2A5619194A4E91 /* MacInkCanvasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 697DC18E291F950D35C51E92 /* MacInkCanvasView.swift */; };
+		2EA289D115414EA95B7B9E14 /* OCRWorker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 704F0BC3EE0F14B64737A154 /* OCRWorker.swift */; };
+		2F63759C87ACBCD8D66D95E4 /* PencilCanvasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1F489DD17ACF97E63598989 /* PencilCanvasView.swift */; };
+		30542B54C7B7D2BBB42617F4 /* Palette.swift in Sources */ = {isa = PBXBuildFile; fileRef = B074774D2C367E7C9D239C67 /* Palette.swift */; };
+		3110B467511AD126CA200A6B /* KoreanOCRService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42AA51BDFA70782BBFB2D8CD /* KoreanOCRService.swift */; };
+		3154E3445EF3DFC40A128D01 /* KoreanOCRService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42AA51BDFA70782BBFB2D8CD /* KoreanOCRService.swift */; };
+		3AE20EEAC904A88B00695CF4 /* OpenAIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD6369E66E30CACCF2A1BB32 /* OpenAIClient.swift */; };
+		4070425B4234403454B37B70 /* KoreanInkApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90AF3FDEF19FB7A60F35A4FE /* KoreanInkApp.swift */; };
+		461C2AA480DEEF89EE13C950 /* InkCanvasTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 356EE0E20A91BB581441D49C /* InkCanvasTests.swift */; };
+		4674C098AD84704AE0C87E6C /* KeychainStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0092CD3815A0BA4A1B83E683 /* KeychainStoreTests.swift */; };
+		4C7899FCE40E87AAEB096DD1 /* InkStroke.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80F74BB23F926FC59995935D /* InkStroke.swift */; };
+		4C7CE23C54AD923B160362C4 /* DictionaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CA48A255EB7C7D0176642F3 /* DictionaryView.swift */; };
+		4DC5DF6F8F245359DD021C9E /* DictionaryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90C273DEF09A5DAF88D4E477 /* DictionaryStore.swift */; };
+		53342ACD9026FD5AAF5BFB6B /* HandwritingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 195FF037E1A53A42618AFB09 /* HandwritingTests.swift */; };
+		55FD9385A99C1CB6D68740D9 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E787C175873242B1F8BF3D5E /* SettingsView.swift */; };
+		576B1A4AC3C5082335BDA16E /* OpenAIModelsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 643E9072FD3EE31289020B0D /* OpenAIModelsTests.swift */; };
+		59B27270C58E44CD84BE6416 /* OpenAIModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 357676FF3F77011661E1ACB8 /* OpenAIModels.swift */; };
+		59E44F3F4CA2A732DED87AEB /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF3836CC198C3674806B07AC /* AppSettings.swift */; };
+		5AF1806A7DB5D26C4FC772AC /* PromptBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2C615D04E0DDE2215304D93 /* PromptBuilder.swift */; };
+		6330673EB206E006EFEED620 /* MacInkCanvasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 697DC18E291F950D35C51E92 /* MacInkCanvasView.swift */; };
+		67FFD411698464926320970C /* PencilCanvasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1F489DD17ACF97E63598989 /* PencilCanvasView.swift */; };
+		685D2250D80832A0D85D5740 /* DictionaryStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90C273DEF09A5DAF88D4E477 /* DictionaryStore.swift */; };
+		7D6A710757D23762691BAF14 /* AppSettingsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD81752C4A81E229F1483157 /* AppSettingsTests.swift */; };
+		85BB961AA1FAEAA43BFF636B /* OpenAIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD6369E66E30CACCF2A1BB32 /* OpenAIClient.swift */; };
+		8D1615D53D1D54ECF225D084 /* WorkspaceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 646011767886281BC7878FE3 /* WorkspaceView.swift */; };
+		90F330A90AB4D9C3A2D8C206 /* DrawingRasterizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11DCDBB4D744D7F4FC078853 /* DrawingRasterizer.swift */; };
+		A137439D439BA1F8AD0FA72A /* WorkspaceViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA15756AE18DEE12C66441F1 /* WorkspaceViewModel.swift */; };
+		AA30E064AB10E7A26A19A7AB /* WorkspaceViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 071FA7CF83C5C21433E1F4CF /* WorkspaceViewModelTests.swift */; };
+		AFACEDEFB52E90670A9E4D7E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3B3C7D7734F8EB3169019E4A /* Assets.xcassets */; };
+		B1872DFFC17F516E4284662F /* PromptBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2C615D04E0DDE2215304D93 /* PromptBuilder.swift */; };
+		B471E7FCFFDBC4B319210CFF /* WorkspaceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 646011767886281BC7878FE3 /* WorkspaceView.swift */; };
+		BE6C3F300E186AFD738C90B1 /* DictionaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CA48A255EB7C7D0176642F3 /* DictionaryView.swift */; };
+		C4AB4B817D4115CAC4F369BA /* PromptBuilderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2424F054455867A1C145C997 /* PromptBuilderTests.swift */; };
+		C8FBF998DDE970D3B227A8E8 /* KeychainStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAD845DEF5997C121733A2C1 /* KeychainStore.swift */; };
+		CA6D344BFFA8C95899C2959F /* OpenAIClientTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7D91531189D26D97190549D /* OpenAIClientTests.swift */; };
+		CD24C0F56DC8BAA3BF44AA5A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3B3C7D7734F8EB3169019E4A /* Assets.xcassets */; };
+		CE431E7C4C79C0499931D3DD /* TestSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC2C42A52D103FF14F04826E /* TestSupport.swift */; };
+		D0EC56ED4B8432122F56E26D /* InkStroke.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80F74BB23F926FC59995935D /* InkStroke.swift */; };
+		D1A704897CC429D87B171B67 /* DrawingRasterizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11DCDBB4D744D7F4FC078853 /* DrawingRasterizer.swift */; };
+		E58095323454BE21840EDA51 /* PencilCanvasController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7023896C4C9F713B01298D89 /* PencilCanvasController.swift */; };
+		EA119067975B332516498C80 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF3836CC198C3674806B07AC /* AppSettings.swift */; };
+		EE1D2CA468EEB6CB2223B7DC /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E787C175873242B1F8BF3D5E /* SettingsView.swift */; };
+		F074FF2AE82F598164443979 /* OpenAIModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 357676FF3F77011661E1ACB8 /* OpenAIModels.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		BAB821FDF2D7106905280C6F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0FF1D153328A85A7F9C92D07 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F6DA36018F9D7A30A6CF947C;
+			remoteInfo = KoreanInk;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0045768C91AD2E570C5CEB3D /* KoreanInkTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = KoreanInkTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		0092CD3815A0BA4A1B83E683 /* KeychainStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainStoreTests.swift; sourceTree = "<group>"; };
+		071FA7CF83C5C21433E1F4CF /* WorkspaceViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkspaceViewModelTests.swift; sourceTree = "<group>"; };
+		0865014DD587808C5FC6F0C3 /* Debug.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Debug.xcconfig; sourceTree = "<group>"; };
+		11DCDBB4D744D7F4FC078853 /* DrawingRasterizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrawingRasterizer.swift; sourceTree = "<group>"; };
+		195FF037E1A53A42618AFB09 /* HandwritingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HandwritingTests.swift; sourceTree = "<group>"; };
+		2396BBDD9B16EC6B206A7992 /* KoreanInkMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KoreanInkMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2424F054455867A1C145C997 /* PromptBuilderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PromptBuilderTests.swift; sourceTree = "<group>"; };
+		2905F6A285D04A753FC34C5C /* DictionaryStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DictionaryStoreTests.swift; sourceTree = "<group>"; };
+		2CA48A255EB7C7D0176642F3 /* DictionaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DictionaryView.swift; sourceTree = "<group>"; };
+		356EE0E20A91BB581441D49C /* InkCanvasTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InkCanvasTests.swift; sourceTree = "<group>"; };
+		357676FF3F77011661E1ACB8 /* OpenAIModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenAIModels.swift; sourceTree = "<group>"; };
+		3B3C7D7734F8EB3169019E4A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		42AA51BDFA70782BBFB2D8CD /* KoreanOCRService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoreanOCRService.swift; sourceTree = "<group>"; };
+		4F38B8AF5AF5911F9A5A50F6 /* Release.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Release.xcconfig; sourceTree = "<group>"; };
+		643E9072FD3EE31289020B0D /* OpenAIModelsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenAIModelsTests.swift; sourceTree = "<group>"; };
+		646011767886281BC7878FE3 /* WorkspaceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkspaceView.swift; sourceTree = "<group>"; };
+		697DC18E291F950D35C51E92 /* MacInkCanvasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacInkCanvasView.swift; sourceTree = "<group>"; };
+		7023896C4C9F713B01298D89 /* PencilCanvasController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PencilCanvasController.swift; sourceTree = "<group>"; };
+		704F0BC3EE0F14B64737A154 /* OCRWorker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OCRWorker.swift; sourceTree = "<group>"; };
+		80F74BB23F926FC59995935D /* InkStroke.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InkStroke.swift; sourceTree = "<group>"; };
+		90AF3FDEF19FB7A60F35A4FE /* KoreanInkApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoreanInkApp.swift; sourceTree = "<group>"; };
+		90C273DEF09A5DAF88D4E477 /* DictionaryStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DictionaryStore.swift; sourceTree = "<group>"; };
+		AC2C42A52D103FF14F04826E /* TestSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TestSupport.swift; sourceTree = "<group>"; };
+		B074774D2C367E7C9D239C67 /* Palette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Palette.swift; sourceTree = "<group>"; };
+		B7D91531189D26D97190549D /* OpenAIClientTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenAIClientTests.swift; sourceTree = "<group>"; };
+		CB7459E638D899D0C4C28659 /* KoreanInk.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = KoreanInk.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DD6369E66E30CACCF2A1BB32 /* OpenAIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenAIClient.swift; sourceTree = "<group>"; };
+		DD81752C4A81E229F1483157 /* AppSettingsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettingsTests.swift; sourceTree = "<group>"; };
+		DF3836CC198C3674806B07AC /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		E1F489DD17ACF97E63598989 /* PencilCanvasView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PencilCanvasView.swift; sourceTree = "<group>"; };
+		E2C615D04E0DDE2215304D93 /* PromptBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PromptBuilder.swift; sourceTree = "<group>"; };
+		E787C175873242B1F8BF3D5E /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		EAD845DEF5997C121733A2C1 /* KeychainStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainStore.swift; sourceTree = "<group>"; };
+		FA15756AE18DEE12C66441F1 /* WorkspaceViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkspaceViewModel.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0A9AD2A35F331B234A8ABEF8 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				CEAA2AB1967F60561DD145CE /* Dictionary */,
+				566F4A4A8D057AF61D5AD1A7 /* Settings */,
+				6AB52C1DAD692DF7A415B8DE /* Workspace */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		1350EEA74CE7573C358CD2BF /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				DD6369E66E30CACCF2A1BB32 /* OpenAIClient.swift */,
+				357676FF3F77011661E1ACB8 /* OpenAIModels.swift */,
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+		566F4A4A8D057AF61D5AD1A7 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				E787C175873242B1F8BF3D5E /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		686AE0B44EA199C6DEC1D98B /* Handwriting */ = {
+			isa = PBXGroup;
+			children = (
+				11DCDBB4D744D7F4FC078853 /* DrawingRasterizer.swift */,
+				80F74BB23F926FC59995935D /* InkStroke.swift */,
+				42AA51BDFA70782BBFB2D8CD /* KoreanOCRService.swift */,
+				697DC18E291F950D35C51E92 /* MacInkCanvasView.swift */,
+				704F0BC3EE0F14B64737A154 /* OCRWorker.swift */,
+				7023896C4C9F713B01298D89 /* PencilCanvasController.swift */,
+				E1F489DD17ACF97E63598989 /* PencilCanvasView.swift */,
+			);
+			path = Handwriting;
+			sourceTree = "<group>";
+		};
+		6AB52C1DAD692DF7A415B8DE /* Workspace */ = {
+			isa = PBXGroup;
+			children = (
+				646011767886281BC7878FE3 /* WorkspaceView.swift */,
+				FA15756AE18DEE12C66441F1 /* WorkspaceViewModel.swift */,
+			);
+			path = Workspace;
+			sourceTree = "<group>";
+		};
+		74D22D186220A5A9B94CB45E /* Security */ = {
+			isa = PBXGroup;
+			children = (
+				EAD845DEF5997C121733A2C1 /* KeychainStore.swift */,
+			);
+			path = Security;
+			sourceTree = "<group>";
+		};
+		7E130D005B97D84060ED878E /* App */ = {
+			isa = PBXGroup;
+			children = (
+				DF3836CC198C3674806B07AC /* AppSettings.swift */,
+				90AF3FDEF19FB7A60F35A4FE /* KoreanInkApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		89C1932699DE45E609036EB4 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				90C273DEF09A5DAF88D4E477 /* DictionaryStore.swift */,
+				E2C615D04E0DDE2215304D93 /* PromptBuilder.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		935F253D7DF26AE176F42056 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				3B3C7D7734F8EB3169019E4A /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		B11805D49184722CF09BE58B /* KoreanInkTests */ = {
+			isa = PBXGroup;
+			children = (
+				DD81752C4A81E229F1483157 /* AppSettingsTests.swift */,
+				2905F6A285D04A753FC34C5C /* DictionaryStoreTests.swift */,
+				195FF037E1A53A42618AFB09 /* HandwritingTests.swift */,
+				356EE0E20A91BB581441D49C /* InkCanvasTests.swift */,
+				0092CD3815A0BA4A1B83E683 /* KeychainStoreTests.swift */,
+				B7D91531189D26D97190549D /* OpenAIClientTests.swift */,
+				643E9072FD3EE31289020B0D /* OpenAIModelsTests.swift */,
+				2424F054455867A1C145C997 /* PromptBuilderTests.swift */,
+				AC2C42A52D103FF14F04826E /* TestSupport.swift */,
+				071FA7CF83C5C21433E1F4CF /* WorkspaceViewModelTests.swift */,
+			);
+			path = KoreanInkTests;
+			sourceTree = "<group>";
+		};
+		BB5ACBC26259FED60415FA75 /* KoreanInk */ = {
+			isa = PBXGroup;
+			children = (
+				7E130D005B97D84060ED878E /* App */,
+				89C1932699DE45E609036EB4 /* Core */,
+				F2BFF62835A6C8DEFF32DE2F /* Design */,
+				0A9AD2A35F331B234A8ABEF8 /* Features */,
+				686AE0B44EA199C6DEC1D98B /* Handwriting */,
+				1350EEA74CE7573C358CD2BF /* Networking */,
+				935F253D7DF26AE176F42056 /* Resources */,
+				74D22D186220A5A9B94CB45E /* Security */,
+			);
+			path = KoreanInk;
+			sourceTree = "<group>";
+		};
+		BB7B8835648A14845F906509 = {
+			isa = PBXGroup;
+			children = (
+				C327E61541175DB58F9DC9D2 /* Config */,
+				BB5ACBC26259FED60415FA75 /* KoreanInk */,
+				B11805D49184722CF09BE58B /* KoreanInkTests */,
+				F9550AF50E3672B67996EA86 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C327E61541175DB58F9DC9D2 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				0865014DD587808C5FC6F0C3 /* Debug.xcconfig */,
+				4F38B8AF5AF5911F9A5A50F6 /* Release.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		CEAA2AB1967F60561DD145CE /* Dictionary */ = {
+			isa = PBXGroup;
+			children = (
+				2CA48A255EB7C7D0176642F3 /* DictionaryView.swift */,
+			);
+			path = Dictionary;
+			sourceTree = "<group>";
+		};
+		F2BFF62835A6C8DEFF32DE2F /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				B074774D2C367E7C9D239C67 /* Palette.swift */,
+			);
+			path = Design;
+			sourceTree = "<group>";
+		};
+		F9550AF50E3672B67996EA86 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CB7459E638D899D0C4C28659 /* KoreanInk.app */,
+				2396BBDD9B16EC6B206A7992 /* KoreanInkMac.app */,
+				0045768C91AD2E570C5CEB3D /* KoreanInkTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		80C403CC70EA2D5DF472AE08 /* KoreanInkMac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D16BFA95045A2FDA133C771B /* Build configuration list for PBXNativeTarget "KoreanInkMac" */;
+			buildPhases = (
+				4ACFD9F725F93C42B57204B2 /* Sources */,
+				B0166709328997ED306DF43C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = KoreanInkMac;
+			packageProductDependencies = (
+			);
+			productName = KoreanInkMac;
+			productReference = 2396BBDD9B16EC6B206A7992 /* KoreanInkMac.app */;
+			productType = "com.apple.product-type.application";
+		};
+		BD120B15AD899B52EB8ECCDF /* KoreanInkTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3B8F9CED0229D2B3550391CD /* Build configuration list for PBXNativeTarget "KoreanInkTests" */;
+			buildPhases = (
+				FDC20BFFDCB494FF4270D39B /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DEE9344F51EF1584481CD3D7 /* PBXTargetDependency */,
+			);
+			name = KoreanInkTests;
+			packageProductDependencies = (
+			);
+			productName = KoreanInkTests;
+			productReference = 0045768C91AD2E570C5CEB3D /* KoreanInkTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F6DA36018F9D7A30A6CF947C /* KoreanInk */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7F89E698B7360E22F98C9E9E /* Build configuration list for PBXNativeTarget "KoreanInk" */;
+			buildPhases = (
+				37CC40DF07533EB121A721A2 /* Sources */,
+				D2C395D44097F5688C41F0D7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = KoreanInk;
+			packageProductDependencies = (
+			);
+			productName = KoreanInk;
+			productReference = CB7459E638D899D0C4C28659 /* KoreanInk.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0FF1D153328A85A7F9C92D07 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					80C403CC70EA2D5DF472AE08 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+					BD120B15AD899B52EB8ECCDF = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					F6DA36018F9D7A30A6CF947C = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 1EBE4A1FFB49CC1B02FC90F3 /* Build configuration list for PBXProject "KoreanInk" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = BB7B8835648A14845F906509;
+			minimizedProjectReferenceProxies = 1;
+			productRefGroup = F9550AF50E3672B67996EA86 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F6DA36018F9D7A30A6CF947C /* KoreanInk */,
+				80C403CC70EA2D5DF472AE08 /* KoreanInkMac */,
+				BD120B15AD899B52EB8ECCDF /* KoreanInkTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B0166709328997ED306DF43C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AFACEDEFB52E90670A9E4D7E /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D2C395D44097F5688C41F0D7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CD24C0F56DC8BAA3BF44AA5A /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		37CC40DF07533EB121A721A2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EA119067975B332516498C80 /* AppSettings.swift in Sources */,
+				4DC5DF6F8F245359DD021C9E /* DictionaryStore.swift in Sources */,
+				4C7CE23C54AD923B160362C4 /* DictionaryView.swift in Sources */,
+				D1A704897CC429D87B171B67 /* DrawingRasterizer.swift in Sources */,
+				D0EC56ED4B8432122F56E26D /* InkStroke.swift in Sources */,
+				C8FBF998DDE970D3B227A8E8 /* KeychainStore.swift in Sources */,
+				11BF109C186CB5C9ACCD53F2 /* KoreanInkApp.swift in Sources */,
+				3110B467511AD126CA200A6B /* KoreanOCRService.swift in Sources */,
+				2487F01E5E2A5619194A4E91 /* MacInkCanvasView.swift in Sources */,
+				20D3553E78C247689662FCA5 /* OCRWorker.swift in Sources */,
+				3AE20EEAC904A88B00695CF4 /* OpenAIClient.swift in Sources */,
+				F074FF2AE82F598164443979 /* OpenAIModels.swift in Sources */,
+				0B2F2AB600F06EA7C2FDC4A2 /* Palette.swift in Sources */,
+				1877280685B8CF42CCB34766 /* PencilCanvasController.swift in Sources */,
+				67FFD411698464926320970C /* PencilCanvasView.swift in Sources */,
+				B1872DFFC17F516E4284662F /* PromptBuilder.swift in Sources */,
+				55FD9385A99C1CB6D68740D9 /* SettingsView.swift in Sources */,
+				8D1615D53D1D54ECF225D084 /* WorkspaceView.swift in Sources */,
+				A137439D439BA1F8AD0FA72A /* WorkspaceViewModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4ACFD9F725F93C42B57204B2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				59E44F3F4CA2A732DED87AEB /* AppSettings.swift in Sources */,
+				685D2250D80832A0D85D5740 /* DictionaryStore.swift in Sources */,
+				BE6C3F300E186AFD738C90B1 /* DictionaryView.swift in Sources */,
+				90F330A90AB4D9C3A2D8C206 /* DrawingRasterizer.swift in Sources */,
+				4C7899FCE40E87AAEB096DD1 /* InkStroke.swift in Sources */,
+				13EEE2748102F8AC96D5352A /* KeychainStore.swift in Sources */,
+				4070425B4234403454B37B70 /* KoreanInkApp.swift in Sources */,
+				3154E3445EF3DFC40A128D01 /* KoreanOCRService.swift in Sources */,
+				6330673EB206E006EFEED620 /* MacInkCanvasView.swift in Sources */,
+				2EA289D115414EA95B7B9E14 /* OCRWorker.swift in Sources */,
+				85BB961AA1FAEAA43BFF636B /* OpenAIClient.swift in Sources */,
+				59B27270C58E44CD84BE6416 /* OpenAIModels.swift in Sources */,
+				30542B54C7B7D2BBB42617F4 /* Palette.swift in Sources */,
+				E58095323454BE21840EDA51 /* PencilCanvasController.swift in Sources */,
+				2F63759C87ACBCD8D66D95E4 /* PencilCanvasView.swift in Sources */,
+				5AF1806A7DB5D26C4FC772AC /* PromptBuilder.swift in Sources */,
+				EE1D2CA468EEB6CB2223B7DC /* SettingsView.swift in Sources */,
+				B471E7FCFFDBC4B319210CFF /* WorkspaceView.swift in Sources */,
+				1F6E547A26F65F45A8715D48 /* WorkspaceViewModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FDC20BFFDCB494FF4270D39B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7D6A710757D23762691BAF14 /* AppSettingsTests.swift in Sources */,
+				01EC2414F735A9A4ECB78C18 /* DictionaryStoreTests.swift in Sources */,
+				53342ACD9026FD5AAF5BFB6B /* HandwritingTests.swift in Sources */,
+				461C2AA480DEEF89EE13C950 /* InkCanvasTests.swift in Sources */,
+				4674C098AD84704AE0C87E6C /* KeychainStoreTests.swift in Sources */,
+				CA6D344BFFA8C95899C2959F /* OpenAIClientTests.swift in Sources */,
+				576B1A4AC3C5082335BDA16E /* OpenAIModelsTests.swift in Sources */,
+				C4AB4B817D4115CAC4F369BA /* PromptBuilderTests.swift in Sources */,
+				CE431E7C4C79C0499931D3DD /* TestSupport.swift in Sources */,
+				AA30E064AB10E7A26A19A7AB /* WorkspaceViewModelTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		DEE9344F51EF1584481CD3D7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F6DA36018F9D7A30A6CF947C /* KoreanInk */;
+			targetProxy = BAB821FDF2D7106905280C6F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1C9EBF627E72F1CA24D3BF37 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Release;
+		};
+		2648D8B5EA53ADABF58C3F93 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4F38B8AF5AF5911F9A5A50F6 /* Release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/Info-macOS.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.koreanink.handwriting.mac;
+				PRODUCT_MODULE_NAME = KoreanInk;
+				PRODUCT_NAME = "Hangeul Ink";
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		6012BA153B9827C71DEE8949 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.koreanink.handwriting.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/KoreanInk.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/KoreanInk";
+			};
+			name = Release;
+		};
+		6A873D224E7EFF5FF3DBC55A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0865014DD587808C5FC6F0C3 /* Debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/Info-macOS.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.koreanink.handwriting.mac;
+				PRODUCT_MODULE_NAME = KoreanInk;
+				PRODUCT_NAME = "Hangeul Ink";
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		6CB84EE7EB8FADCE019E655E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0865014DD587808C5FC6F0C3 /* Debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Config/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.koreanink.handwriting;
+				PRODUCT_NAME = KoreanInk;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		6FD4FDC5CF1FB789B82F79DA /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4F38B8AF5AF5911F9A5A50F6 /* Release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Config/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.koreanink.handwriting;
+				PRODUCT_NAME = KoreanInk;
+				SDKROOT = iphoneos;
+			};
+			name = Release;
+		};
+		CF885F11E885F6D7DD53E299 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.koreanink.handwriting.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/KoreanInk.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/KoreanInk";
+			};
+			name = Debug;
+		};
+		F09E16BDAE93CC21C74E4BE2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1EBE4A1FFB49CC1B02FC90F3 /* Build configuration list for PBXProject "KoreanInk" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F09E16BDAE93CC21C74E4BE2 /* Debug */,
+				1C9EBF627E72F1CA24D3BF37 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		3B8F9CED0229D2B3550391CD /* Build configuration list for PBXNativeTarget "KoreanInkTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CF885F11E885F6D7DD53E299 /* Debug */,
+				6012BA153B9827C71DEE8949 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7F89E698B7360E22F98C9E9E /* Build configuration list for PBXNativeTarget "KoreanInk" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6CB84EE7EB8FADCE019E655E /* Debug */,
+				6FD4FDC5CF1FB789B82F79DA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D16BFA95045A2FDA133C771B /* Build configuration list for PBXNativeTarget "KoreanInkMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6A873D224E7EFF5FF3DBC55A /* Debug */,
+				2648D8B5EA53ADABF58C3F93 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0FF1D153328A85A7F9C92D07 /* Project object */;
+}
